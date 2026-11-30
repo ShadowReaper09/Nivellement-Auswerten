@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1f6feb"/>
+  <!-- Gelände -->
+  <polyline points="70,372 170,344 270,382 380,350 442,362" fill="none" stroke="#9fc2ff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Ziellinie -->
+  <line x1="196" y1="196" x2="334" y2="196" stroke="#ffd166" stroke-width="10" stroke-dasharray="20 14" stroke-linecap="round"/>
+  <!-- Stativ -->
+  <g stroke="#ffffff" stroke-width="12" stroke-linecap="round">
+    <line x1="150" y1="226" x2="108" y2="346"/>
+    <line x1="150" y1="226" x2="192" y2="346"/>
+    <line x1="150" y1="226" x2="150" y2="340"/>
+  </g>
+  <!-- Nivelliergerät -->
+  <rect x="104" y="174" width="96" height="44" rx="12" fill="#ffffff"/>
+  <rect x="186" y="184" width="22" height="24" rx="5" fill="#ffffff"/>
+  <!-- Messlatte -->
+  <rect x="340" y="118" width="40" height="244" rx="6" fill="#ffffff"/>
+  <g fill="#1f6feb">
+    <rect x="340" y="140" width="22" height="14"/>
+    <rect x="340" y="176" width="22" height="14"/>
+    <rect x="340" y="212" width="22" height="14"/>
+    <rect x="340" y="248" width="22" height="14"/>
+    <rect x="340" y="284" width="22" height="14"/>
+    <rect x="340" y="320" width="22" height="14"/>
+  </g>
+</svg>
